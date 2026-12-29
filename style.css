@@ -75,6 +75,8 @@ figure img { display: block; width: 100%; object-fit: cover; }
 .nav { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 60; display: flex; align-items: center; gap: 4px; padding: 5px; max-width: calc(100vw - 16px); background: var(--black); color: var(--white); border-radius: 999px; box-shadow: 0 0 0 1.5px rgba(243,239,230,0.9), 0 14px 34px rgba(0,0,0,0.3); font: 600 13.5px/1 var(--body); }
 .nav-name { display: flex; align-items: center; gap: 10px; padding-right: 12px; text-decoration: none; white-space: nowrap; font: 800 13.5px/1 var(--head); font-stretch: 112%; text-transform: uppercase; }
 .mark { width: 34px; height: 34px; border-radius: 50%; display: block; flex: 0 0 auto; }
+.nav-name { flex-shrink: 0; }
+.nav-name .mark { max-width: none; object-fit: contain; }
 .nav-menu { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
 .nav-menu::-webkit-scrollbar { display: none; }
 .nav-menu a { padding: 10px 13px; border-radius: 999px; text-decoration: none; white-space: nowrap; transition: background 0.2s, color 0.2s; }
